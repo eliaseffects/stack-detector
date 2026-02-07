@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #091124;
+  --surface: #f4f7fb;
+  --accent: #0e7c66;
+  --mint: #7be0c8;
+  --sky: #58a6ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans), sans-serif;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(123, 224, 200, 0.52), transparent 46%),
+    radial-gradient(circle at 88% 10%, rgba(88, 166, 255, 0.33), transparent 42%),
+    linear-gradient(165deg, #f6fbff 0%, #eef5ff 40%, #e8f8f2 100%);
+}
+
+.page-shell {
+  min-height: 100vh;
+}
+
+.glass-card {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(7, 24, 46, 0.11);
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 18px 45px rgba(4, 8, 12, 0.14);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
